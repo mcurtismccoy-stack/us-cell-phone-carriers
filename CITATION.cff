@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the Zenodo DOI below."
+type: dataset
+title: "List of US Cell Phone Carriers and MVNOs: Host Network and Shutdown Status"
+authors:
+  - name: "BestCellular.com"
+version: "2026-11-27.3"
+date-released: 2026-11-27
+doi: 10.5281/zenodo.24614145
+license: CC-BY-4.0
+url: "https://bestcellular.com/data/"
+repository: "https://github.com/mcurtismccoy-stack/us-cell-phone-carriers"
+abstract: "US cell phone carriers, MVNOs and phone-service brands, each mapped to the network that carries its calls, with a flag for brands that no longer operate. Companion dataset: US wireless carriers that shut down."
+keywords:
+  - US cell phone carriers
+  - MVNO
+  - host network
+  - Verizon
+  - T-Mobile
+  - AT&T
+  - defunct carriers
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24614145
+    description: "All versions of the carrier list"
+  - type: doi
+    value: 10.5281/zenodo.24618486
+    description: "Companion dataset: US wireless carriers that shut down"
+  - type: url
+    value: "https://bestcellular.com/carriers-that-shut-down/"
+    description: "Live list of carriers that shut down"

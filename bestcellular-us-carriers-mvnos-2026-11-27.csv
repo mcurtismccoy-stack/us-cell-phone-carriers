@@ -1,0 +1,324 @@
+# Best Cellular US carrier host-network dataset
+# Source: https://bestcellular.com/data/
+# Licence: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+# Attribution required: credit Best Cellular and link back to the source above.
+# Verified: 2026-11-27
+# defunct=yes means the provider no longer operates. The record is kept so the name resolves.
+provider,slug,url,host_network,type,status,defunct,verified
+"7-Eleven Speak Out Wireless",7-eleven-speak-out-wireless,https://bestcellular.com/7-eleven-speak-out-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"Access Wireless",access-wireless,https://bestcellular.com/access-wireless/,T-Mobile,mobile,confirmed,,2026-11-27
+"Affinity Cellular",affinity-cellular,https://bestcellular.com/affinity-cellular/,Verizon,mobile,confirmed,,2026-11-27
+"Affinity4 Wireless",affinity4-wireless,https://bestcellular.com/affinity4-wireless/,Verizon,mobile,confirmed,,2026-11-27
+"Aio Wireless",aio-wireless,https://bestcellular.com/aio-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"AiR by Lexvor",air-by-lexvor,https://bestcellular.com/air-by-lexvor/,,mobile,"not confirmed",,2026-11-27
+"AirLink Mobile",airlink-mobile,https://bestcellular.com/airlink-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"AirVoice Wireless",airvoice-wireless,https://bestcellular.com/airvoice-wireless/,AT&T,mobile,confirmed,,2026-11-27
+"Alaska Communications Wireless",alaska-communications-wireless,https://bestcellular.com/alaska-communications-wireless/,"Own network",mobile,confirmed,yes,2026-11-27
+"Albany Mutual Telephone",albany-mutual-telephone,https://bestcellular.com/albany-mutual-telephone/,,mobile,"not confirmed",yes,2026-11-27
+Alltel,alltel,https://bestcellular.com/alltel/,"More than one",mobile,confirmed,yes,2026-11-27
+"Allvoi Wireless",allvoi-wireless,https://bestcellular.com/allvoi-wireless/,AT&T,mobile,confirmed,,2026-11-27
+"America’s Favorite Mobile",americas-favorite-mobile,https://bestcellular.com/americas-favorite-mobile/,,mobile,"not confirmed",,2026-11-27
+"Amp’d Mobile",ampd-mobile,https://bestcellular.com/ampd-mobile/,Verizon,mobile,confirmed,yes,2026-11-27
+"Appalachian Wireless",appalachian-wireless,https://bestcellular.com/appalachian-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Assist Wireless",assist-wireless,https://bestcellular.com/assist-wireless/,,mobile,"not confirmed",,2026-11-27
+"Assurance Wireless",assurance-wireless,https://bestcellular.com/assurance-wireless/,T-Mobile,mobile,confirmed,,2026-11-27
+ASTAC,astac,https://bestcellular.com/astac/,AT&T,mobile,confirmed,,2026-11-27
+ASTCA,astca,https://bestcellular.com/astca/,"Own network",mobile,confirmed,,2026-11-27
+"AT&T GoPhone",att-gophone,https://bestcellular.com/att-gophone/,AT&T,mobile,confirmed,yes,2026-11-27
+"AT&T Landline",att-landline,https://bestcellular.com/att-landline/,AT&T,wireline,confirmed,,2026-11-27
+"AT&T Postpaid",att-postpaid,https://bestcellular.com/att-postpaid/,AT&T,mobile,confirmed,,2026-11-27
+"AT&T Prepaid",att-prepaid,https://bestcellular.com/att-prepaid/,AT&T,mobile,confirmed,,2026-11-27
+"Best Cellular",best-cellular,https://bestcellular.com/best-cellular/,,mobile,"not confirmed",yes,2026-11-27
+"Big River Telephone Company",big-river-telephone-company,https://bestcellular.com/big-river-telephone-company/,,wireline,"not confirmed",,2026-11-27
+"Big Sky Mobile",big-sky-mobile,https://bestcellular.com/big-sky-mobile/,"Own network",mobile,confirmed,yes,2026-11-27
+BirchMobile,birchmobile,https://bestcellular.com/birchmobile/,,mobile,"not confirmed",yes,2026-11-27
+"Black Wireless",black-wireless,https://bestcellular.com/black-wireless/,AT&T,mobile,confirmed,,2026-11-27
+"Blaze Wireless",blaze-wireless,https://bestcellular.com/blaze-wireless/,"Own network",mobile,confirmed,yes,2026-11-27
+"Blue Jay Wireless",blue-jay-wireless,https://bestcellular.com/blue-jay-wireless/,"More than one",mobile,confirmed,yes,2026-11-27
+"Blue Wireless",blue-wireless,https://bestcellular.com/blue-wireless/,"Own network",mobile,confirmed,yes,2026-11-27
+"Bluegrass Cellular",bluegrass-cellular,https://bestcellular.com/bluegrass-cellular/,Verizon,mobile,confirmed,yes,2026-11-27
+"Bluegreen Mobile",bluegreen-mobile,https://bestcellular.com/bluegreen-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Bluesky American Samoa",bluesky-american-samoa,https://bestcellular.com/bluesky-american-samoa/,"Own network",mobile,confirmed,,2026-11-27
+"Boom Mobile",boom-mobile,https://bestcellular.com/boom-mobile/,"More than one",mobile,confirmed,yes,2026-11-27
+"Boost Infinite",boost-infinite,https://bestcellular.com/boost-infinite/,AT&T,mobile,confirmed,yes,2026-11-27
+"Boost Mobile",boost-mobile,https://bestcellular.com/boost-mobile/,AT&T,mobile,confirmed,,2026-11-27
+"Bravado Wireless",bravado-wireless,https://bestcellular.com/bravado-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Breakaway Wireless",breakaway-wireless,https://bestcellular.com/breakaway-wireless/,,mobile,"not confirmed",yes,2026-11-27
+"Breezeline Mobile",breezeline-mobile,https://bestcellular.com/breezeline-mobile/,AT&T,mobile,confirmed,,2026-11-27
+Brightspot,brightspot,https://bestcellular.com/brightspot/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Bristol Bay Cellular Partnership",bristol-bay-cellular-partnership,https://bestcellular.com/bristol-bay-cellular-partnership/,"Own network",mobile,confirmed,,2026-11-27
+Broadpoint,broadpoint,https://bestcellular.com/broadpoint/,"Own network",mobile,confirmed,yes,2026-11-27
+"Budget Mobile",budget-mobile,https://bestcellular.com/budget-mobile/,"More than one",mobile,confirmed,yes,2026-11-27
+"BYO Wireless",byo-wireless,https://bestcellular.com/byo-wireless/,Verizon,mobile,confirmed,yes,2026-11-27
+BZRMobile,bzrmobile,https://bestcellular.com/bzrmobile/,,mobile,"not confirmed",yes,2026-11-27
+"C Spire",c-spire,https://bestcellular.com/c-spire/,"Own network",mobile,confirmed,,2026-11-27
+"Caffee Communications",caffee-communications,https://bestcellular.com/caffee-communications/,Verizon,mobile,confirmed,yes,2026-11-27
+campusSIMs,campussims,https://bestcellular.com/campussims/,T-Mobile,mobile,confirmed,,2026-11-27
+"Carolina West Wireless",carolina-west-wireless,https://bestcellular.com/carolina-west-wireless/,Verizon,mobile,confirmed,yes,2026-11-27
+Cellcom,cellcom,https://bestcellular.com/cellcom/,"Own network",mobile,confirmed,,2026-11-27
+CellNUVO,cellnuvo,https://bestcellular.com/cellnuvo/,Verizon,mobile,confirmed,,2026-11-27
+"Cellular Abroad",cellular-abroad,https://bestcellular.com/cellular-abroad/,AT&T,mobile,confirmed,,2026-11-27
+"Cellular One",cellular-one,https://bestcellular.com/cellular-one/,"Own network",mobile,confirmed,,2026-11-27
+Charge,charge,https://bestcellular.com/charge/,,mobile,"not confirmed",yes,2026-11-27
+"Chariton Valley Wireless",chariton-valley-wireless,https://bestcellular.com/chariton-valley-wireless/,Verizon,mobile,confirmed,yes,2026-11-27
+"Charity Mobile",charity-mobile,https://bestcellular.com/charity-mobile/,,mobile,"not confirmed",,2026-11-27
+"Chat Mobility",chat-mobility,https://bestcellular.com/chat-mobility/,Verizon,mobile,confirmed,yes,2026-11-27
+"Chit Chat Mobile",chit-chat-mobile,https://bestcellular.com/chit-chat-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Choice Wireless",choice-wireless,https://bestcellular.com/choice-wireless/,"Own network",mobile,confirmed,yes,2026-11-27
+"Cincinnati Bell Wireless",cincinnati-bell-wireless,https://bestcellular.com/cincinnati-bell-wireless/,"Own network",mobile,confirmed,yes,2026-11-27
+"Circle-K Talk-and-Go",circle-k-talk-and-go,https://bestcellular.com/circle-k-talk-and-go/,AT&T,mobile,confirmed,yes,2026-11-27
+"Claro Puerto Rico",claro,https://bestcellular.com/claro/,"Own network",mobile,confirmed,,2026-11-27
+ClearTalk,clear-talk,https://bestcellular.com/clear-talk/,"Own network",mobile,confirmed,yes,2026-11-27
+Clearwire,clearwire,https://bestcellular.com/clearwire/,"Own network",mobile,confirmed,yes,2026-11-27
+Cloven,cloven,https://bestcellular.com/cloven/,,mobile,"not confirmed",yes,2026-11-27
+"Colorado Valley Communications",colorado-valley-communications,https://bestcellular.com/colorado-valley-communications/,,wireline,"not confirmed",,2026-11-27
+"Common Cents Mobile",common-cents-mobile,https://bestcellular.com/common-cents-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Community Phone",community-phone,https://bestcellular.com/community-phone/,"More than one",mobile,confirmed,,2026-11-27
+"Consolidated Telephone Co",consolidated-telephone-co,https://bestcellular.com/consolidated-telephone-co/,,wireline,"not confirmed",,2026-11-27
+"Consumer Cellular",consumer-cellular,https://bestcellular.com/consumer-cellular/,AT&T,mobile,confirmed,,2026-11-27
+"Copper Valley Telecom",copper-valley-telecom,https://bestcellular.com/copper-valley-telecom/,"Own network",mobile,confirmed,,2026-11-27
+"Cordova Wireless",cordova-wireless,https://bestcellular.com/cordova-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Cox Mobile",cox-mobile,https://bestcellular.com/cox-mobile/,Verizon,mobile,confirmed,,2026-11-27
+"Credo Mobile",credo-mobile,https://bestcellular.com/credo-mobile/,Verizon,mobile,confirmed,,2026-11-27
+"Cricket Wireless",cricket-wireless,https://bestcellular.com/cricket-wireless/,AT&T,mobile,confirmed,,2026-11-27
+"CTC Wireless",ctc-wireless,https://bestcellular.com/ctc-wireless/,"Own network",mobile,confirmed,yes,2026-11-27
+CTExcel,ctexcel,https://bestcellular.com/ctexcel/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Custer Telephone Cooperative",custer-telephone-cooperative,https://bestcellular.com/custer-telephone-cooperative/,,wireline,"not confirmed",,2026-11-27
+"DataJack – Quamtel, Inc.",datajack-quamtel-inc,https://bestcellular.com/datajack-quamtel-inc/,"More than one",mobile,confirmed,yes,2026-11-27
+DataPass,datapass,https://bestcellular.com/datapass/,"More than one",mobile,confirmed,yes,2026-11-27
+"Disney Mobile",disney-mobile,https://bestcellular.com/disney-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"DTC Wireless",dtc-wireless,https://bestcellular.com/dtc-wireless/,,mobile,"not confirmed",yes,2026-11-27
+"Earth Tones Wireless",earth-tones-wireless,https://bestcellular.com/earth-tones-wireless/,,mobile,"not confirmed",yes,2026-11-27
+"EarthLink Business",earthlink-business,https://bestcellular.com/earthlink-business/,,wireline,"not confirmed",,2026-11-27
+"EarthLink Wireless",earthlink-wireless,https://bestcellular.com/earthlink-wireless/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Easy Choice Wireless",easy-choice-wireless,https://bestcellular.com/easy-choice-wireless/,T-Mobile,mobile,confirmed,,2026-11-27
+EasyGo,easygo,https://bestcellular.com/easygo/,AT&T,mobile,confirmed,,2026-11-27
+"Eco Mobile",eco-mobile,https://bestcellular.com/eco-mobile/,"More than one",mobile,confirmed,,2026-11-27
+"Embarq Wireless",embarq-wireless,https://bestcellular.com/embarq-wireless/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"ENC Mobile",enc-mobile,https://bestcellular.com/enc-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"enTouch Wireless",entouch-wireless,https://bestcellular.com/entouch-wireless/,Verizon,mobile,confirmed,,2026-11-27
+"enVie Mobile",envie-mobile,https://bestcellular.com/envie-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Español Mobile",espanol-mobile,https://bestcellular.com/espanol-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"ETC (Enhanced Telecommunications Corporation)",etc-enhanced-telecommunication-corporation,https://bestcellular.com/etc-enhanced-telecommunication-corporation/,,mobile,"not confirmed",yes,2026-11-27
+"Evolve Voice / Evolve Broadband",evolve-voice-evolve-broadband,https://bestcellular.com/evolve-voice-evolve-broadband/,"Own network",mobile,confirmed,,2026-11-27
+"Expo Mobile",expo-mobile,https://bestcellular.com/expo-mobile/,"More than one",mobile,confirmed,yes,2026-11-27
+"FairPoint Communications",fairpoint-communications,https://bestcellular.com/fairpoint-communications/,"Own network",wireline,confirmed,yes,2026-11-27
+"FamilyTalk Wireless",familytalk-wireless,https://bestcellular.com/familytalk-wireless/,"More than one",mobile,confirmed,yes,2026-11-27
+"Farmers Mutual Telephone Company",farmers-mutual-telephone-company,https://bestcellular.com/farmers-mutual-telephone-company/,,mobile,"not confirmed",yes,2026-11-27
+"FeelSafe Wireless",feelsafe-wireless,https://bestcellular.com/feelsafe-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"Firefly Mobile",firefly-mobile,https://bestcellular.com/firefly-mobile/,AT&T,mobile,confirmed,yes,2026-11-27
+"Flash Wireless",flash-wireless,https://bestcellular.com/flash-wireless/,"More than one",mobile,confirmed,yes,2026-11-27
+"FMP Wireless",fmp-wireless,https://bestcellular.com/fmp-wireless/,Verizon,mobile,confirmed,,2026-11-27
+FordMobile,fordmobile,https://bestcellular.com/fordmobile/,,mobile,"not confirmed",yes,2026-11-27
+FreedomPop,freedompop,https://bestcellular.com/freedompop/,AT&T,mobile,confirmed,,2026-11-27
+"FreeUp Mobile",freeup-mobile,https://bestcellular.com/freeup-mobile/,AT&T,mobile,confirmed,,2026-11-27
+"Frontier Communications",frontier-communications,https://bestcellular.com/frontier-communications/,"Own network",wireline,confirmed,yes,2026-11-27
+"FTC Wireless",ftc-wireless,https://bestcellular.com/ftc-wireless/,AT&T,mobile,confirmed,,2026-11-27
+"Fuzion Mobile",fuzion-mobile,https://bestcellular.com/fuzion-mobile/,AT&T,mobile,confirmed,yes,2026-11-27
+"Gabb Wireless",gabb-wireless,https://bestcellular.com/gabb-wireless/,Verizon,mobile,confirmed,,2026-11-27
+"Garden Valley Telephone Company",garden-valley-telephone-company,https://bestcellular.com/garden-valley-telephone-company/,Verizon,mobile,confirmed,,2026-11-27
+"GCI Wireless",gci-wireless,https://bestcellular.com/gci-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Gen Mobile",gen-mobile,https://bestcellular.com/gen-mobile/,"More than one",mobile,confirmed,,2026-11-27
+"GIV Mobile",giv-mobile,https://bestcellular.com/giv-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"good2GO Mobile",good2go-mobile,https://bestcellular.com/good2go-mobile/,"More than one",mobile,confirmed,,2026-11-27
+"Google Fi",google-fi,https://bestcellular.com/google-fi/,T-Mobile,mobile,confirmed,,2026-11-27
+"Google Voice",google-voice,https://bestcellular.com/google-voice/,,voip,"not confirmed",,2026-11-27
+"GoSmart Mobile",gosmart-mobile,https://bestcellular.com/gosmart-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+GreatCall,greatcall,https://bestcellular.com/greatcall/,Verizon,mobile,confirmed,yes,2026-11-27
+"GTC Wireless",gtc-wireless,https://bestcellular.com/gtc-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"H2O Wireless",h2o-wireless,https://bestcellular.com/h2o-wireless/,AT&T,mobile,confirmed,,2026-11-27
+Helio,helio,https://bestcellular.com/helio/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Helium Mobile",helium-mobile,https://bestcellular.com/helium-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"Hello Mobile",hello-mobile,https://bestcellular.com/hello-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"HipHop Global Mobile",hiphop-global-mobile,https://bestcellular.com/hiphop-global-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Ideal Mobile",ideal-mobile,https://bestcellular.com/ideal-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Illinois Valley Cellular",illinois-valley-cellular,https://bestcellular.com/illinois-valley-cellular/,"Own network",mobile,confirmed,,2026-11-27
+"Indigo Wireless",indigo-wireless,https://bestcellular.com/indigo-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"Infinium Wireless",infinium-wireless,https://bestcellular.com/infinium-wireless/,"More than one",mobile,confirmed,yes,2026-11-27
+"Infrastructure Networks",infrastructure-networks,https://bestcellular.com/infrastructure-networks/,,mobile,"not confirmed",,2026-11-27
+"Inland Cellular",inland-cellular,https://bestcellular.com/inland-cellular/,"Own network",mobile,confirmed,,2026-11-27
+"iQ Cellular",iq-cellular,https://bestcellular.com/iq-cellular/,"More than one",mobile,confirmed,yes,2026-11-27
+"Itel UTel",itel-utel,https://bestcellular.com/itel-utel/,,mobile,"not confirmed",yes,2026-11-27
+"Jaguar Mobile",jaguar-mobile,https://bestcellular.com/jaguar-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Jethro Mobile",jethro-mobile,https://bestcellular.com/jethro-mobile/,,mobile,"not confirmed",,2026-11-27
+"Jolt Mobile",jolt-mobile,https://bestcellular.com/jolt-mobile/,AT&T,mobile,confirmed,,2026-11-27
+"Jump Mobile",jump-mobile,https://bestcellular.com/jump-mobile/,"Own network",mobile,confirmed,yes,2026-11-27
+Kajeet,kajeet,https://bestcellular.com/kajeet/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Karma Mobility",karma-mobility,https://bestcellular.com/karma-mobility/,,mobile,"not confirmed",,2026-11-27
+"KDDI Mobile",kddi-mobile,https://bestcellular.com/kddi-mobile/,AT&T,mobile,confirmed,yes,2026-11-27
+KidsConnect,kidsconnect,https://bestcellular.com/kidsconnect/,T-Mobile,mobile,confirmed,,2026-11-27
+"Kroger Wireless (i-wireless)",kroger-wireless,https://bestcellular.com/kroger-wireless/,T-Mobile,mobile,confirmed,,2026-11-27
+"Leap Wireless",leap-wireless,https://bestcellular.com/leap-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"Liberty Mobile",liberty-mobile,https://bestcellular.com/liberty-mobile/,"Own network",mobile,confirmed,,2026-11-27
+"Liberty Wireless",liberty-wireless,https://bestcellular.com/liberty-wireless/,T-Mobile,mobile,confirmed,,2026-11-27
+"Life Wireless",life-wireless,https://bestcellular.com/life-wireless/,"More than one",mobile,confirmed,,2026-11-27
+"Limitless Mobile",limitless-mobile,https://bestcellular.com/limitless-mobile/,"Own network",mobile,confirmed,,2026-11-27
+"Line 2 / Toktumi",line-2-toktumi,https://bestcellular.com/line-2-toktumi/,,voip,"not confirmed",,2026-11-27
+Lively,lively,https://bestcellular.com/lively/,Verizon,mobile,confirmed,,2026-11-27
+"Lucky Wireless",lucky-wireless,https://bestcellular.com/lucky-wireless/,Verizon,mobile,confirmed,yes,2026-11-27
+Lycamobile,lycamobile,https://bestcellular.com/lycamobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"Madstar Mobile",madstar-mobile,https://bestcellular.com/madstar-mobile/,Verizon,mobile,confirmed,,2026-11-27
+MagicJack,magicjack,https://bestcellular.com/magicjack/,,voip,"not confirmed",,2026-11-27
+"Mango Mobile",mango-mobile,https://bestcellular.com/mango-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"Maxsip Telecom",maxsip-telecom,https://bestcellular.com/maxsip-telecom/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Mediacom Mobile",mediacom-mobile,https://bestcellular.com/mediacom-mobile/,Verizon,mobile,confirmed,,2026-11-27
+"Metro by T-Mobile",metropcs,https://bestcellular.com/metropcs/,T-Mobile,mobile,confirmed,,2026-11-27
+"Mi Gente Mobile",mi-gente-mobile,https://bestcellular.com/mi-gente-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Mid-Rivers Communications",mid-rivers-communications,https://bestcellular.com/mid-rivers-communications/,"Own network",mobile,confirmed,yes,2026-11-27
+Millenicom,millenicom,https://bestcellular.com/millenicom/,Verizon,mobile,confirmed,yes,2026-11-27
+"Mingo Wireless",mingo-wireless,https://bestcellular.com/mingo-wireless/,,mobile,"not confirmed",yes,2026-11-27
+"Mint Mobile",mint-mobile,https://bestcellular.com/mint-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"Mobile ESPN",mobile-espn,https://bestcellular.com/mobile-espn/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+MobileNation,mobilenation,https://bestcellular.com/mobilenation/,Verizon,mobile,confirmed,yes,2026-11-27
+MobileX,mobilex,https://bestcellular.com/mobilex/,Verizon,mobile,confirmed,,2026-11-27
+"MOSH Mobile",mosh-mobile,https://bestcellular.com/mosh-mobile/,,mobile,"not confirmed",yes,2026-11-27
+Movida,movida,https://bestcellular.com/movida/,,mobile,"not confirmed",yes,2026-11-27
+"MTA Solutions",mta-solutions,https://bestcellular.com/mta-solutions/,"Own network",wireline,confirmed,yes,2026-11-27
+"Naked Mobile",naked-mobile,https://bestcellular.com/naked-mobile/,"More than one",mobile,confirmed,,2026-11-27
+"Nemont / Sagebrush Cellular",nemont-sagebrush-cellular,https://bestcellular.com/nemont-sagebrush-cellular/,"Own network",mobile,confirmed,,2026-11-27
+"NET10 Wireless",net10-wireless,https://bestcellular.com/net10-wireless/,"More than one",mobile,confirmed,,2026-11-27
+NetZero,netzero,https://bestcellular.com/netzero/,,mobile,"not confirmed",yes,2026-11-27
+"Nex-Tech Wireless",nex-tech-wireless,https://bestcellular.com/nex-tech-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Next G Mobile",next-g-mobile,https://bestcellular.com/next-g-mobile/,Verizon,mobile,confirmed,yes,2026-11-27
+Nextel,nextel,https://bestcellular.com/nextel/,"Own network",mobile,confirmed,yes,2026-11-27
+"NNTC Wireless",nntc-wireless,https://bestcellular.com/nntc-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Northwest Cell",northwest-cell,https://bestcellular.com/northwest-cell/,"Own network",mobile,confirmed,yes,2026-11-27
+"NOW Mobile",now-mobile,https://bestcellular.com/now-mobile/,Verizon,mobile,confirmed,,2026-11-27
+"NTT DoCoMo USA",ntt-docomo-usa,https://bestcellular.com/ntt-docomo-usa/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Omni Prepaid",omni-prepaid,https://bestcellular.com/omni-prepaid/,,mobile,"not confirmed",yes,2026-11-27
+"Open Mobile PR",open-mobile-pr,https://bestcellular.com/open-mobile-pr/,"Own network",mobile,confirmed,yes,2026-11-27
+"Optimum Mobile",optimum-mobile,https://bestcellular.com/optimum-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"OTG Mobile",otg-mobile,https://bestcellular.com/otg-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"OTZ Cellular",otz-cellular,https://bestcellular.com/otz-cellular/,"Own network",mobile,confirmed,,2026-11-27
+"Page Plus Cellular",page-plus-cellular,https://bestcellular.com/page-plus-cellular/,Verizon,mobile,confirmed,,2026-11-27
+"Patriot Mobile",patriot-mobile,https://bestcellular.com/patriot-mobile/,"More than one",mobile,confirmed,,2026-11-27
+Phonata,phonata,https://bestcellular.com/phonata/,"More than one",mobile,confirmed,yes,2026-11-27
+"Pine Belt Wireless",pine-belt-wireless,https://bestcellular.com/pine-belt-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Pine Cellular",pine-cellular,https://bestcellular.com/pine-cellular/,"Own network",mobile,confirmed,,2026-11-27
+"Pioneer Cellular",pioneer-cellular,https://bestcellular.com/pioneer-cellular/,Verizon,mobile,confirmed,yes,2026-11-27
+"Pix Wireless",pix-wireless,https://bestcellular.com/pix-wireless/,AT&T,mobile,confirmed,,2026-11-27
+"PlatinumTel Mobile",platinumtel-mobile,https://bestcellular.com/platinumtel-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"PrepaYd Wireless",prepayd-wireless,https://bestcellular.com/prepayd-wireless/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+PrimeCo,primeco,https://bestcellular.com/primeco/,Verizon,mobile,confirmed,yes,2026-11-27
+"Project Fi",project-fi,https://bestcellular.com/project-fi/,T-Mobile,mobile,confirmed,yes,2026-11-27
+PTCI,ptci,https://bestcellular.com/ptci/,"Own network",mobile,confirmed,,2026-11-27
+PTel,ptel,https://bestcellular.com/ptel/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Pulse Cellular",pulse-cellular,https://bestcellular.com/pulse-cellular/,"More than one",mobile,confirmed,,2026-11-27
+"Puppy Wireless",puppy-wireless,https://bestcellular.com/puppy-wireless/,Verizon,mobile,confirmed,yes,2026-11-27
+"Pure Mobile",pure-mobile,https://bestcellular.com/pure-mobile/,Verizon,mobile,confirmed,yes,2026-11-27
+"Pure Talk USA",pure-talk-usa,https://bestcellular.com/pure-talk-usa/,AT&T,mobile,confirmed,,2026-11-27
+"Pure Unlimited",pure-unlimited,https://bestcellular.com/pure-unlimited/,AT&T,mobile,confirmed,yes,2026-11-27
+"Q Link Wireless",q-link-wireless,https://bestcellular.com/q-link-wireless/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Qwest Wireless",qwest-wireless,https://bestcellular.com/qwest-wireless/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Randolph Wireless",randolph-wireless,https://bestcellular.com/randolph-wireless/,Verizon,mobile,confirmed,,2026-11-27
+"Reach Mobile",reach-mobile,https://bestcellular.com/reach-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Ready Mobile",ready-mobile,https://bestcellular.com/ready-mobile/,"More than one",mobile,confirmed,yes,2026-11-27
+"Real Mobile",real-mobile,https://bestcellular.com/real-mobile/,"More than one",mobile,confirmed,yes,2026-11-27
+"Red Pocket Mobile",red-pocket-mobile,https://bestcellular.com/red-pocket-mobile/,"More than one",mobile,confirmed,,2026-11-27
+"Red Stick Wireless",red-stick-wireless,https://bestcellular.com/red-stick-wireless/,"More than one",mobile,confirmed,yes,2026-11-27
+"Redzone Wireless",redzone-wireless,https://bestcellular.com/redzone-wireless/,,mobile,"not confirmed",,2026-11-27
+"Republic Wireless",republic-wireless,https://bestcellular.com/republic-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"Revol Wireless",revol-wireless,https://bestcellular.com/revol-wireless/,"Own network",mobile,confirmed,yes,2026-11-27
+RingPlus,ringplus,https://bestcellular.com/ringplus/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Roam Mobility",roam-mobility,https://bestcellular.com/roam-mobility/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Rock Wireless",rock-wireless,https://bestcellular.com/rock-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"ROK Mobile",rok-mobile,https://bestcellular.com/rok-mobile/,AT&T,mobile,confirmed,yes,2026-11-27
+"SafeLink Wireless",safelink-wireless,https://bestcellular.com/safelink-wireless/,Verizon,mobile,confirmed,,2026-11-27
+"SafetyNet Wireless",safetynet-wireless,https://bestcellular.com/safetynet-wireless/,"More than one",mobile,confirmed,,2026-11-27
+"Scratch Wireless",scratch-wireless,https://bestcellular.com/scratch-wireless/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Seawolf Wireless",seawolf-wireless,https://bestcellular.com/seawolf-wireless/,,mobile,"not confirmed",,2026-11-27
+"Selectel Wireless",selectel-wireless,https://bestcellular.com/selectel-wireless/,Verizon,mobile,confirmed,,2026-11-27
+"Shaka Mobile",shaka-mobile,https://bestcellular.com/shaka-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Shentel Wireless",shentel,https://bestcellular.com/shentel/,"Own network",wireline,confirmed,yes,2026-11-27
+"Silver Star Communications",silver-star-communications,https://bestcellular.com/silver-star-communications/,"Own network",mobile,confirmed,yes,2026-11-27
+"Simple Freedom",simple-freedom,https://bestcellular.com/simple-freedom/,"Own network",mobile,confirmed,yes,2026-11-27
+"Simple Mobile",simple-mobile,https://bestcellular.com/simple-mobile/,"More than one",mobile,confirmed,,2026-11-27
+Skype,skype,https://bestcellular.com/skype/,"Own network",voip,confirmed,yes,2026-11-27
+"SkyView Wireless",skyview-wireless,https://bestcellular.com/skyview-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+"Slate Mobile",slate-mobile,https://bestcellular.com/slate-mobile/,,mobile,"not confirmed",,2026-11-27
+"Snake River PCS",snake-river-pcs,https://bestcellular.com/snake-river-pcs/,,mobile,"not confirmed",yes,2026-11-27
+Solavei,solavei,https://bestcellular.com/solavei/,T-Mobile,mobile,confirmed,yes,2026-11-27
+SouthernLINC,southernlinc,https://bestcellular.com/southernlinc/,"Own network",mobile,confirmed,,2026-11-27
+"Sparklight Mobile",sparklight-mobile,https://bestcellular.com/sparklight-mobile/,,mobile,"not confirmed",,2026-11-27
+"Spectrum Mobile",spectrum-mobile,https://bestcellular.com/spectrum-mobile/,Verizon,mobile,confirmed,,2026-11-27
+"Speed Talk Mobile",speed-talk-mobile,https://bestcellular.com/speed-talk-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"Spot Mobile",spot-mobile,https://bestcellular.com/spot-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Sprint Postpaid",sprint-postpaid,https://bestcellular.com/sprint-postpaid/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Sprint Prepaid",sprint-prepaid,https://bestcellular.com/sprint-prepaid/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"SRT Communications",srt-communications,https://bestcellular.com/srt-communications/,,wireline,"not confirmed",yes,2026-11-27
+"StandUp Wireless",standup-wireless,https://bestcellular.com/standup-wireless/,T-Mobile,mobile,confirmed,,2026-11-27
+"STi Mobile",sti-mobile,https://bestcellular.com/sti-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"Straight Talk",straight-talk,https://bestcellular.com/straight-talk/,Verizon,mobile,confirmed,,2026-11-27
+"STRATA Networks",strata-networks,https://bestcellular.com/strata-networks/,"Own network",mobile,confirmed,,2026-11-27
+"Stream Wireless",stream-wireless,https://bestcellular.com/stream-wireless/,,mobile,"not confirmed",yes,2026-11-27
+"SWT Mobile",swt-mobile,https://bestcellular.com/swt-mobile/,AT&T,mobile,confirmed,yes,2026-11-27
+"T-Mobile Postpaid",t-mobile-postpaid,https://bestcellular.com/t-mobile-postpaid/,T-Mobile,mobile,confirmed,,2026-11-27
+"T-Mobile Prepaid",t-mobile-prepaid,https://bestcellular.com/t-mobile-prepaid/,T-Mobile,mobile,confirmed,,2026-11-27
+"TAG Mobile",tag-mobile,https://bestcellular.com/tag-mobile/,AT&T,mobile,confirmed,,2026-11-27
+TalkForGood,talkforgood,https://bestcellular.com/talkforgood/,Verizon,mobile,confirmed,yes,2026-11-27
+"TDS Mobile",tds-mobile,https://bestcellular.com/tds-mobile/,,mobile,"not confirmed",,2026-11-27
+"TDS Telecom",tds-telecom,https://bestcellular.com/tds-telecom/,,wireline,"not confirmed",,2026-11-27
+"TelAlaska Cellular",telalaska-cellular,https://bestcellular.com/telalaska-cellular/,"Own network",mobile,confirmed,,2026-11-27
+"Telava Mobile",telava-mobile,https://bestcellular.com/telava-mobile/,"Own network",mobile,confirmed,yes,2026-11-27
+"Telcel America",telcel-america,https://bestcellular.com/telcel-america/,,mobile,"not confirmed",yes,2026-11-27
+Tello,tello,https://bestcellular.com/tello/,T-Mobile,mobile,confirmed,,2026-11-27
+Teltik,teltik,https://bestcellular.com/teltik/,T-Mobile,mobile,confirmed,,2026-11-27
+"Tempo Telecom",tempo-telecom,https://bestcellular.com/tempo-telecom/,T-Mobile,mobile,confirmed,,2026-11-27
+"TerraCom Wireless",terracom-wireless,https://bestcellular.com/terracom-wireless/,"More than one",mobile,confirmed,,2026-11-27
+TextNow,textnow,https://bestcellular.com/textnow/,T-Mobile,mobile,confirmed,,2026-11-27
+"The People’s Operator USA",the-peoples-operator-usa,https://bestcellular.com/the-peoples-operator-usa/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Thumb Cellular",thumb-cellular,https://bestcellular.com/thumb-cellular/,"Own network",mobile,confirmed,,2026-11-27
+Ting,ting,https://bestcellular.com/ting/,T-Mobile,mobile,confirmed,,2026-11-27
+"Torch Wireless",torch-wireless,https://bestcellular.com/torch-wireless/,,mobile,"not confirmed",,2026-11-27
+"Total Call Mobile",total-call-mobile,https://bestcellular.com/total-call-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Total Wireless",total-wireless,https://bestcellular.com/total-wireless/,Verizon,mobile,confirmed,,2026-11-27
+"Touch Mobile",touch-mobile,https://bestcellular.com/touch-mobile/,,mobile,"not confirmed",yes,2026-11-27
+"TPO Mobile",tpo-mobile,https://bestcellular.com/tpo-mobile/,"More than one",mobile,confirmed,yes,2026-11-27
+Tracfone,tracfone,https://bestcellular.com/tracfone/,Verizon,mobile,confirmed,,2026-11-27
+"Triangle Mobile",triangle-mobile,https://bestcellular.com/triangle-mobile/,"Own network",mobile,confirmed,yes,2026-11-27
+"Troomi Wireless",troomi-wireless,https://bestcellular.com/troomi-wireless/,AT&T,mobile,confirmed,,2026-11-27
+TruConnect,truconnect,https://bestcellular.com/truconnect/,"More than one",mobile,confirmed,,2026-11-27
+"Trump Mobile",trump-mobile,https://bestcellular.com/trump-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"Trumpet Mobile",trumpet-mobile,https://bestcellular.com/trumpet-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+Truphone,truphone,https://bestcellular.com/truphone/,,mobile,"not confirmed",yes,2026-11-27
+Twigby,twigby,https://bestcellular.com/twigby/,Verizon,mobile,confirmed,,2026-11-27
+"TúYo Mobile",tuyo-mobile,https://bestcellular.com/tuyo-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Ultra Mobile",ultra-mobile,https://bestcellular.com/ultra-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+"Union Wireless",union-wireless,https://bestcellular.com/union-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"United Wireless / Westlink Communications",united-wireless-westlink-communications,https://bestcellular.com/united-wireless-westlink-communications/,"Own network",mobile,confirmed,,2026-11-27
+"Univision Mobile",univision-mobile,https://bestcellular.com/univision-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"UNREAL Mobile",unreal-mobile,https://bestcellular.com/unreal-mobile/,,mobile,"not confirmed",,2026-11-27
+UppWireless,uppwireless,https://bestcellular.com/uppwireless/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"US Cellular",us-cellular,https://bestcellular.com/us-cellular/,T-Mobile,mobile,confirmed,,2026-11-27
+"US Mobile",us-mobile,https://bestcellular.com/us-mobile/,"More than one",mobile,confirmed,,2026-11-27
+"UVA Mobile",uva-mobile,https://bestcellular.com/uva-mobile/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"UWT Mobile",uwt-mobile,https://bestcellular.com/uwt-mobile/,"More than one",mobile,confirmed,yes,2026-11-27
+"Value Wireless",value-wireless,https://bestcellular.com/value-wireless/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"Venn Mobile",venn-mobile,https://bestcellular.com/venn-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Verizon Postpaid",verizon-postpaid,https://bestcellular.com/verizon-postpaid/,Verizon,mobile,confirmed,,2026-11-27
+"Verizon Prepaid",verizon-prepaid,https://bestcellular.com/verizon-prepaid/,Verizon,mobile,confirmed,,2026-11-27
+"Viaero Wireless",viaero-wireless,https://bestcellular.com/viaero-wireless/,"Own network",mobile,confirmed,,2026-11-27
+"Virgin Mobile USA",virgin-mobile,https://bestcellular.com/virgin-mobile/,AT&T,mobile,confirmed,yes,2026-11-27
+Visible,visible,https://bestcellular.com/visible/,Verizon,mobile,confirmed,,2026-11-27
+Voce,voce,https://bestcellular.com/voce/,AT&T,mobile,confirmed,yes,2026-11-27
+Vonage,vonage,https://bestcellular.com/vonage/,,voip,"not confirmed",,2026-11-27
+"Votel Mobile",votel-mobile,https://bestcellular.com/votel-mobile/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+"Voyager Mobile",voyager-mobile,https://bestcellular.com/voyager-mobile/,,mobile,"not confirmed",yes,2026-11-27
+VTel,vtel,https://bestcellular.com/vtel/,"Own network",mobile,confirmed,,2026-11-27
+"Walmart Family Mobile",walmart-family-mobile,https://bestcellular.com/walmart-family-mobile/,"More than one",mobile,confirmed,,2026-11-27
+"West Central Wireless",west-central-wireless,https://bestcellular.com/west-central-wireless/,Verizon,mobile,confirmed,yes,2026-11-27
+Wing,wing-alpha,https://bestcellular.com/wing-alpha/,"More than one",mobile,confirmed,,2026-11-27
+"Wireless Services US",wireless-services-us,https://bestcellular.com/wireless-services-us/,Verizon,mobile,confirmed,yes,2026-11-27
+"WOW Mobile PCS",wow-mobile-pcs,https://bestcellular.com/wow-mobile-pcs/,,mobile,"not confirmed",yes,2026-11-27
+"WOW! Mobile",wow-mobile,https://bestcellular.com/wow-mobile/,T-Mobile,mobile,confirmed,,2026-11-27
+WUE,wue,https://bestcellular.com/wue/,,mobile,"not confirmed",yes,2026-11-27
+"XCellular USA",xcellular-usa,https://bestcellular.com/xcellular-usa/,,mobile,"not confirmed",yes,2026-11-27
+"XE Mobile",xe-mobile,https://bestcellular.com/xe-mobile/,AT&T,mobile,confirmed,yes,2026-11-27
+"Xfinity Mobile",xfinity-mobile,https://bestcellular.com/xfinity-mobile/,Verizon,mobile,confirmed,,2026-11-27
+"Yahoo Mobile",yahoo-mobile,https://bestcellular.com/yahoo-mobile/,Verizon,mobile,confirmed,yes,2026-11-27
+Zact,zact,https://bestcellular.com/zact/,"Sprint (retired)",mobile,confirmed,yes,2026-11-27
+Zapp,zapp,https://bestcellular.com/zapp/,,mobile,"not confirmed",yes,2026-11-27
+"ZERO11 Wireless",zero11-wireless,https://bestcellular.com/zero11-wireless/,AT&T,mobile,confirmed,yes,2026-11-27
+ZingPCS,zingpcs,https://bestcellular.com/zingpcs/,"More than one",mobile,confirmed,yes,2026-11-27
+"ZIP SIM",zip-sim,https://bestcellular.com/zip-sim/,T-Mobile,mobile,confirmed,yes,2026-11-27
+"ZUMA Prepaid",zuma-prepaid,https://bestcellular.com/zuma-prepaid/,,mobile,"not confirmed",yes,2026-11-27
